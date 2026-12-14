@@ -36,7 +36,7 @@
 
 <h2 align="center">🌐 Connect With Me</h2>
 
-<p align="center">   <a href="https://github.com/Thanuj-g">     <img src="https://img.shields.io/badge/GitHub-181717?style=for-the-badge&logo=github&logoColor=white" />   </a>   <a href="https://my-portfolio-git-master-thanuj-gs-projects.vercel.app">     <img src="https://img.shields.io/badge/Portfolio-0A66C2?style=for-the-badge&logo=vercel&logoColor=white" />   </a> </p>
+<p align="center">   <a href="https://github.com/Thanuj-g">     <img src="https://img.shields.io/badge/GitHub-181717?style=for-the-badge&logo=github&logoColor=white" />   </a>   <a href="https://thanujhennayake-portfolio.vercel.app/">     <img src="https://img.shields.io/badge/Portfolio-0A66C2?style=for-the-badge&logo=vercel&logoColor=white" />   </a> </p>
 
 <hr/>
 
